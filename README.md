@@ -26,7 +26,7 @@ Paste a store link, press **Start**, and the app does the rest.
 
 ## Features
 
-| | |
+| Feature | What it means |
 |---|---|
 | **Original images** | Finds the originally uploaded image rather than the smaller copy shown on the page, wherever the store makes it available. |
 | **Safe compression** | Image width and height never change. If compression cannot make a file smaller, the original is kept. |
