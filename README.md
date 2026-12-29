@@ -2,7 +2,7 @@
 
 <img src="assets/logo.png" width="110" alt="Araby Brand logo">
 
-# Araby Image Tools
+# Araby Brand Image Tools
 
 **Download every product image from an online store, compress it without visible quality loss, and get a full Excel report.**
 
@@ -20,7 +20,7 @@ English · [العربية](README.ar.md)
 
 ## Overview
 
-Araby Image Tools is a desktop app built by Araby Brand for teams that manage online stores. It replaces the manual routine of saving product images one by one, running them through a compression website, and tracking the results by hand.
+Araby Brand Image Tools is a desktop app for teams that manage online stores. It replaces the manual routine of saving product images one by one, running them through a compression website, and tracking the results by hand.
 
 Paste a store link, press **Start**, and the app does the rest.
 
